@@ -5,10 +5,11 @@
     box-sizing: border-box;
     text-decoration: none;
     list-style: none;
+    font-family: 'Karla', sans-serif;
 }
 
 button {
     cursor: pointer;
     outline: none;
-    
+
 }
